@@ -1,0 +1,41 @@
+{
+  "vcpkg-configuration": {
+    "default-registry": {
+      "kind": "git",
+      "baseline": "9f8fff7f4cc138d96fe881c37878ee23ed395fc9",
+      "repository": "https://github.com/microsoft/vcpkg"
+    },
+    "registries": [
+      {
+        "kind": "artifact",
+        "location": "https://github.com/microsoft/vcpkg-ce-catalog/archive/refs/heads/main.zip",
+        "name": "microsoft"
+      }
+    ]
+  },
+  "name": "blur",
+  "dependencies": [
+    {
+      "name": "boost-asio",
+      "version>=": "1.83.0"
+    },
+    {
+      "name": "boost-process",
+      "version>=": "1.83.0"
+    },
+    "cli11",
+    {
+      "name": "cppwinrt",
+      "platform": "windows"
+    },
+    "cpr",
+    {
+      "name": "freetype",
+      "platform": "windows"
+    },
+    "gtest",
+    "nlohmann-json",
+    "tl-expected",
+    "spdlog"
+  ]
+}
